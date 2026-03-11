@@ -1,0 +1,71 @@
+.app-container {
+  min-height: 100vh;
+  padding: 40px;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/stopwatch-lg-bg.png');
+  background-size: cover;
+  background-position: right bottom;
+  font-family: Roboto;
+}
+
+.heading {
+  font-family: 'Roboto';
+  color: #333333;
+  font-size: 32px;
+  margin-left: 70px;
+}
+
+.stopwatch-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+  max-width: 300px;
+  background-color: #ffffff;
+  padding: 10px;
+  box-shadow: 0px 4px 16px 0px #bfbfbf;
+  border-radius: 10px;
+}
+
+.timer-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.clock-img {
+  width: 20px;
+}
+
+.timer-display {
+  text-align: center;
+  font-size: 40px;
+  margin: 20px 0;
+}
+
+.timer {
+  display: flex;
+  justify-content: space-between;
+  min-width: 200px;
+}
+
+.btn {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+}
+
+.start-btn {
+  background-color: #1db05f;
+}
+
+.stop-btn {
+  background-color: #ef0d36;
+}
+
+.reset-btn {
+  background-color: #eaa800;
+}
